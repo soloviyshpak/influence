@@ -1,0 +1,254 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  box-sizing: border-box;
+}
+.hero {
+  background-image: url('../img/main-bg.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+}
+.hero__title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 60px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.4;
+  color: #fff;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.hero__btn {
+  position: absolute;
+  top: 95%;
+  left: 50%;
+  transform: translate(-50%, -95%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: scale 0.3s;
+}
+.hero__btn:hover {
+  scale: 1.1;
+}
+
+.sobchak {
+  padding-top: 50px;
+  padding-bottom: 100px;
+  position: relative;
+}
+.sobchak__quote {
+  width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.sobchak__quote p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.4;
+  color: #000;
+}
+.sobchak__quote img {
+  border-radius: 100%;
+  width: 300px;
+  height: 175px;
+  object-fit: cover;
+}
+.sobchak__text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.4;
+  color: #2300a3;
+  width: 1000px;
+  margin: 50px auto 0;
+}
+
+.scroll-widget {
+  margin: 100px auto;
+  position: relative;
+  max-width: 900px;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.scroll-container {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scroll {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  height: 100%;
+  background: #f5e8c7;
+  border-radius: 6px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 1.2s ease-out;
+  padding: 40px 50px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+.scroll-unrolled {
+  transform: scaleY(1);
+}
+
+.scroll-text {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease 0.5s, transform 0.8s ease 0.5s;
+  height: 100%;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.scroll-text::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scroll-text::-webkit-scrollbar-track {
+  background: #e6d3a3;
+  border-radius: 3px;
+}
+
+.scroll-text::-webkit-scrollbar-thumb {
+  background: #8b4513;
+  border-radius: 3px;
+}
+
+.text-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #5d4037;
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.scroll-content {
+  font-size: 1.15rem;
+  color: #4e342e;
+  text-align: justify;
+  line-height: 1.7;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.scroll-ends {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 25px;
+  background: #8b4513;
+  z-index: 2;
+}
+
+.scroll-top {
+  top: 0;
+  border-radius: 6px 6px 0 0;
+}
+
+.scroll-bottom {
+  bottom: 0;
+  border-radius: 0 0 6px 6px;
+}
+
+.widget-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #000;
+  font-size: 2rem;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.widget-hint {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-size: 0.95rem;
+  font-style: italic;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+  .scroll-widget {
+    padding: 0 15px;
+  }
+
+  .scroll {
+    padding: 30px 25px 20px;
+    max-width: 100%;
+  }
+
+  .scroll-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .scroll-content {
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+
+  .widget-title {
+    font-size: 1.7rem;
+    margin-bottom: 30px;
+  }
+
+  .scroll-widget {
+    margin: 70px auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .scroll {
+    padding: 25px 20px 20px;
+  }
+
+  .scroll-title {
+    font-size: 1.3rem;
+  }
+
+  .scroll-content {
+    font-size: 1rem;
+    text-align: left;
+  }
+
+  .widget-title {
+    font-size: 1.5rem;
+  }
+
+  .scroll-text {
+    padding-right: 5px;
+  }
+}
