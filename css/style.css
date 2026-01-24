@@ -52,7 +52,6 @@ body {
 .hero__btn:hover {
   scale: 1.1;
 }
-
 .sobchak {
   padding-top: 50px;
   padding-bottom: 100px;
@@ -93,7 +92,6 @@ body {
   width: 1000px;
   margin: 50px auto 0;
 }
-
 .scroll-widget {
   margin: 100px auto;
   position: relative;
@@ -101,7 +99,6 @@ body {
   padding: 0 20px;
   width: 100%;
 }
-
 .scroll-container {
   position: relative;
   width: 100%;
@@ -111,7 +108,6 @@ body {
   justify-content: center;
   align-items: center;
 }
-
 .scroll {
   position: relative;
   width: 100%;
@@ -129,11 +125,9 @@ body {
   justify-content: flex-start;
   overflow: hidden;
 }
-
 .scroll-unrolled {
   transform: scaleY(1);
 }
-
 .scroll-text {
   opacity: 0;
   transform: translateY(20px);
@@ -142,26 +136,21 @@ body {
   overflow-y: auto;
   padding-right: 10px;
 }
-
 .scroll-text::-webkit-scrollbar {
   width: 6px;
 }
-
 .scroll-text::-webkit-scrollbar-track {
   background: #e6d3a3;
   border-radius: 3px;
 }
-
 .scroll-text::-webkit-scrollbar-thumb {
   background: #8b4513;
   border-radius: 3px;
 }
-
 .text-visible {
   opacity: 1;
   transform: translateY(0);
 }
-
 .scroll-title {
   font-size: 1.8rem;
   font-weight: 700;
@@ -170,7 +159,6 @@ body {
   text-align: center;
   font-family: 'Montserrat', sans-serif;
 }
-
 .scroll-content {
   font-size: 1.15rem;
   color: #4e342e;
@@ -178,7 +166,6 @@ body {
   line-height: 1.7;
   font-family: 'Montserrat', sans-serif;
 }
-
 .scroll-ends {
   position: absolute;
   left: 0;
@@ -187,17 +174,14 @@ body {
   background: #8b4513;
   z-index: 2;
 }
-
 .scroll-top {
   top: 0;
   border-radius: 6px 6px 0 0;
 }
-
 .scroll-bottom {
   bottom: 0;
   border-radius: 0 0 6px 6px;
 }
-
 .widget-title {
   text-align: center;
   margin-bottom: 40px;
@@ -206,7 +190,6 @@ body {
   font-weight: 600;
   font-family: 'Montserrat', sans-serif;
 }
-
 .widget-hint {
   text-align: center;
   margin-top: 20px;
@@ -215,7 +198,6 @@ body {
   font-style: italic;
   font-family: 'Montserrat', sans-serif;
 }
-
 /* Мобильная адаптация */
 @media (max-width: 768px) {
   .scroll-widget {
@@ -246,7 +228,6 @@ body {
     margin: 70px auto;
   }
 }
-
 @media (max-width: 480px) {
   .scroll {
     padding: 25px 20px 20px;
@@ -269,7 +250,6 @@ body {
     padding-right: 5px;
   }
 }
-
 .appearance {
   padding-top: 50px;
   padding-bottom: 90px;
@@ -287,19 +267,16 @@ body {
   width: 100%;
   font-family: 'Montserrat', sans-serif;
 }
-
 .appearance__year {
   flex: 1;
   padding: 30px;
   text-align: center;
   position: relative;
 }
-
 /* Градиентные границы для среднего элемента */
 .appearance__year:nth-child(2) {
   position: relative;
 }
-
 .appearance__year:nth-child(2)::before,
 .appearance__year:nth-child(2)::after {
   content: '';
@@ -309,15 +286,12 @@ body {
   width: 3px;
   background: linear-gradient(to bottom, transparent, #aaa, transparent);
 }
-
 .appearance__year:nth-child(2)::before {
   left: 0;
 }
-
 .appearance__year:nth-child(2)::after {
   right: 0;
 }
-
 .appearance__year h4 {
   margin: 0 0 20px 0;
   font-size: 1.8rem;
@@ -327,7 +301,6 @@ body {
   text-transform: uppercase;
   letter-spacing: 1px;
 }
-
 .appearance__year p {
   margin: 0;
   line-height: 1.7;
@@ -338,7 +311,6 @@ body {
   font-weight: 400;
   font-size: 1.05rem;
 }
-
 .usachev__quote {
   width: 1000px;
   max-width: 90%;
@@ -349,7 +321,6 @@ body {
   gap: 40px;
   position: relative;
 }
-
 .usachev__quote p {
   font-family: 'Montserrat', sans-serif;
   font-size: 26px;
@@ -366,7 +337,6 @@ body {
   z-index: 2;
   margin: 0;
 }
-
 /* Добавляем кавычки */
 .usachev__quote p::before {
   content: '❝';
@@ -378,7 +348,6 @@ body {
   font-family: serif;
   line-height: 1;
 }
-
 .usachev__quote img {
   border-radius: 50%;
   width: 220px;
@@ -390,7 +359,6 @@ body {
   position: relative;
   flex-shrink: 0;
 }
-
 /* Декоративный элемент для связи изображения и цитаты */
 .usachev__quote::before {
   content: '';
@@ -408,10 +376,9 @@ body {
   left: 50%;
   transform: translate(-50%, -90%);
 }
-
 .attention {
-}
-.attention__wrapper {
+  padding-bottom: 100px;
+  position: relative;
 }
 .attention__title {
   margin-bottom: 30px;
@@ -476,4 +443,77 @@ body {
   text-align: justify;
   line-height: 1.4;
   color: #000;
+}
+.hero__btn--attention {
+  top: 97%;
+  left: 50%;
+  transform: translate(-50%, -97%);
+}
+.marketing {
+  height: 100vh;
+  background-image: url('../img/bg-1.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 50px;
+  position: relative;
+}
+.marketing__wrapper {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+.marketing__title {
+  color: #fff;
+  font-size: 52px;
+  margin-top: 50px;
+}
+.marketing__text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: justify;
+  line-height: 1.4;
+  color: #fff;
+}
+.marketing__text p {
+  margin-bottom: 30px;
+}
+.danger {
+  height: 100vh;
+  background-image: url('../img/bg-2.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-top: 5px;
+  padding-top: 50px;
+  position: relative;
+}
+.danger__title {
+  color: #fff;
+  font-size: 52px;
+  margin-top: 50px;
+}
+.danger__list {
+  counter-reset: li;
+  text-align: justify;
+  margin-top: 60px;
+}
+.danger__item {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: justify;
+  line-height: 1.4;
+  color: #fff;
+  counter-increment: li;
+  margin-bottom: 30px;
+}
+.danger__item::before {
+  content: counter(li) '. ';
+}
+.danger__item:last-child {
+  margin: 0;
 }
