@@ -8,6 +8,12 @@ body {
   width: 1000px;
   margin: 0 auto;
 }
+.title {
+  font-family: 'Montserrat';
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+}
 .hero {
   background-image: url('../img/main-bg.jpg');
   background-repeat: no-repeat;
@@ -266,12 +272,10 @@ body {
 
 .appearance {
   padding-top: 50px;
+  padding-bottom: 90px;
+  position: relative;
 }
 .appearance__title {
-  font-family: 'Montserrat';
-  font-size: 36px;
-  font-weight: 700;
-  text-align: center;
   margin-bottom: 30px;
 }
 .appearance__years {
@@ -398,4 +402,78 @@ body {
   top: 50%;
   transform: translateY(-50%);
   z-index: 1;
+}
+.hero__btn--usachev {
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -90%);
+}
+
+.attention {
+}
+.attention__wrapper {
+}
+.attention__title {
+  margin-bottom: 30px;
+}
+.attention__text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.4;
+  text-align: justify;
+  color: #180070;
+  margin-bottom: 30px;
+}
+.attention__text:last-child {
+  margin: 0;
+}
+.attention__quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+.attention__quote p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: justify;
+  line-height: 1.4;
+  color: #000;
+  border: 2px solid #000;
+  border-right: none;
+  padding: 10px 45px 10px 15px;
+  margin-right: -20px;
+}
+.attention__quote img {
+  border: 2px solid #000;
+  border-radius: 100%;
+}
+.attention_a4quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 15px;
+  margin-bottom: 30px;
+}
+.attention_a4quote img {
+  border-radius: 100%;
+  width: 200px;
+  height: 135px;
+  object-fit: cover;
+}
+.attention_a4quote p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: justify;
+  line-height: 1.4;
+  color: #000;
 }
