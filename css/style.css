@@ -203,27 +203,22 @@ body {
   .scroll-widget {
     padding: 0 15px;
   }
-
   .scroll {
     padding: 30px 25px 20px;
     max-width: 100%;
   }
-
   .scroll-title {
     font-size: 1.5rem;
     margin-bottom: 15px;
   }
-
   .scroll-content {
     font-size: 1.05rem;
     line-height: 1.6;
   }
-
   .widget-title {
     font-size: 1.7rem;
     margin-bottom: 30px;
   }
-
   .scroll-widget {
     margin: 70px auto;
   }
@@ -232,20 +227,16 @@ body {
   .scroll {
     padding: 25px 20px 20px;
   }
-
   .scroll-title {
     font-size: 1.3rem;
   }
-
   .scroll-content {
     font-size: 1rem;
     text-align: left;
   }
-
   .widget-title {
     font-size: 1.5rem;
   }
-
   .scroll-text {
     padding-right: 5px;
   }
@@ -516,4 +507,65 @@ body {
 }
 .danger__item:last-child {
   margin: 0;
+}
+.psycho {
+  padding-top: 80px;
+  padding-bottom: 50px;
+}
+.psycho__wrapper {
+}
+.psycho__title {
+  margin-bottom: 50px;
+}
+.psycho__versus {
+  display: flex;
+  justify-content: space-around;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 26px;
+  margin-top: 30px;
+}
+.psycho__positive {
+}
+.psycho__positive-title {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.psycho__positive-list {
+  list-style: disc;
+}
+.psycho__positive-item {
+}
+.psycho__negative {
+}
+.psycho__negative-title {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.psycho__negative-list {
+  list-style: disc;
+}
+.psycho__negative-item {
+}
+.psycho__quote {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 15px;
+  margin-top: 30px;
+}
+.psycho__quote img {
+  width: 200px;
+  height: 138px;
+  border-radius: 100%;
+  object-fit: cover;
+}
+.psycho__quote p {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 24px;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: justify;
+  line-height: 1.4;
+  color: #000;
 }
