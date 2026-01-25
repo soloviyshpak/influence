@@ -18,7 +18,7 @@ body {
   background-image: url('../img/main-bg.jpg');
   background-repeat: no-repeat;
   background-size: cover;
-  height: 100vh;
+  height: 945px;
   position: relative;
 }
 .hero__title {
@@ -441,7 +441,7 @@ body {
   transform: translate(-50%, -97%);
 }
 .marketing {
-  height: 100vh;
+  height: 945px;
   background-image: url('../img/bg-1.jpg');
   background-repeat: no-repeat;
   background-size: cover;
@@ -472,7 +472,7 @@ body {
   margin-bottom: 30px;
 }
 .danger {
-  height: 100vh;
+  height: 945px;
   background-image: url('../img/bg-2.jpg');
   background-repeat: no-repeat;
   background-size: cover;
@@ -777,7 +777,7 @@ body {
   content: counter(li) '. ';
 }
 .future {
-  height: 100vh;
+  height: 945px;
   background-image: url('../img/bg-3.jpg');
   background-repeat: no-repeat;
   background-size: cover;
@@ -797,7 +797,6 @@ body {
   text-align: justify;
 }
 .future__content-title {
-  font-family: 'Comic Sans MS';
   margin-bottom: 10px;
   font-weight: 700;
 }
