@@ -43,3 +43,42 @@ document.addEventListener('DOMContentLoaded', function () {
   // Также проверяем при изменении размера окна
   window.addEventListener('resize', checkScroll);
 });
+
+// Аккордион
+document.addEventListener('DOMContentLoaded', function () {
+  const accordionItems = document.querySelectorAll('.direct__accordion-item');
+
+  accordionItems.forEach((item) => {
+    const title = item.querySelector('.direct__accordion-title');
+    const content = item.querySelector('.direct__accordion-inner');
+
+    title.addEventListener('click', function (e) {
+      e.preventDefault();
+
+      // Закрываем все открытые элементы
+      accordionItems.forEach((otherItem) => {
+        if (otherItem !== item) {
+          const otherTitle = otherItem.querySelector(
+            '.direct__accordion-title'
+          );
+          const otherContent = otherItem.querySelector(
+            '.direct__accordion-inner'
+          );
+          otherTitle.classList.remove('active');
+          otherContent.classList.remove('active');
+        }
+      });
+
+      // Открываем/закрываем текущий элемент
+      const isActive = title.classList.contains('active');
+
+      if (isActive) {
+        title.classList.remove('active');
+        content.classList.remove('active');
+      } else {
+        title.classList.add('active');
+        content.classList.add('active');
+      }
+    });
+  });
+});
